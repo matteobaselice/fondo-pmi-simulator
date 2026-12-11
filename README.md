@@ -1,6 +1,6 @@
 # Fondo PMI | Policy Impact Simulator
 
-Versione base 1.0 — materiale supplementare proposto per il paper *Il Fondo di garanzia per le PMI: una valutazione ex post dell'accesso al credito, degli impatti economici e dei costi pubblici* (Matteo Baselice, Luigi Tiziano Credendino, Vito Pensiero; Università degli Studi di Napoli Federico II), §§ 7.4–7.5, pp. 23–27.
+Versione base 1.0 — materiale supplementare del paper *Il Fondo di garanzia per le PMI: una valutazione ex post dell'accesso al credito, degli impatti economici e dei costi pubblici* (Matteo Baselice, Luigi Tiziano Credendino, Vito Pensiero; Università degli Studi di Napoli Federico II), §§ 7.4–7.5.
 
 ## Avvio locale (facoltativo)
 
