@@ -53,7 +53,7 @@ p=Params(**{k: st.session_state[k]/100 if k in ('g','d','e','rho','alpha','r','s
 m=calculate(p)
 st.title('Fondo PMI | Policy Impact Simulator')
 st.caption('Matteo Baselice · Luigi Tiziano Credendino · Vito Pensiero | Università degli Studi di Napoli Federico II | v1.0')
-st.markdown('**Simulatore del § 7.5 del paper** · Analisi del rischio, costo fiscale e pareggio sociale.')
+st.markdown('**Simulatore dei §§ 7.2–7.3 del paper** · Analisi del rischio, costo fiscale e pareggio sociale.')
 st.info('Modello deterministico illustrativo. I valori sono ipotesi, non previsioni né stime causali del Fondo. Tutti gli importi sono in milioni di euro salvo diversa indicazione.')
 if m['CF'] < 0 or m['K'] < 0:
     st.warning('Lo scenario genera un costo netto negativo. La formula lineare è applicata anche a questo caso (estensione algebrica); interpretare con cautela il beneficio distorsivo implicito e l’eventuale soglia negativa.')
@@ -98,7 +98,7 @@ st.plotly_chart(fig2,use_container_width=True)
 st.caption(f"Costo sociale K = {money(m['pv_admin'])} di gestione reale + {money(m['distortion'])} di costo distorsivo + {money(p.H)} di ulteriori costi reali. I trasferimenti non sono conteggiati integralmente come costi sociali.")
 
 with st.expander('Formule, ipotesi e limiti scientifici'):
-    st.markdown('**Riferimento:** *Il Fondo di garanzia per le PMI: una valutazione ex post dell’accesso al credito, degli impatti economici e dei costi pubblici*, §§ 7.4–7.5, pp. 23–27, equazioni (2)–(5).')
+    st.markdown('**Riferimento:** *Oltre l’accesso al credito: efficacia economica e sostenibilità delle garanzie pubbliche alle PMI*, §§ 7.2–7.3, equazioni (2)–(5).')
     st.latex(r'EL_{om}=Lgde(1-\rho)')
     st.latex(r'CF=\frac{Lgde}{(1+r)^3}-\frac{Lgde\rho}{(1+r)^5}+A\sum_{t=1}^{5}(1+r)^{-t}-P')
     st.latex(r'K=PV(A)+\lambda CF+H')
