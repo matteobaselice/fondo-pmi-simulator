@@ -15,16 +15,6 @@ python -m streamlit run app.py
 
 Su Windows, attivare con `.venv\Scripts\activate`. L'applicazione si apre nel browser. Nessuna chiave API o database richiesti.
 
-## Pubblicazione tramite GitHub e Streamlit
-
-1. Estrarre lo ZIP. Creare un repository pubblico su https://github.com/new, per esempio `fondo-pmi-simulator`. Non occorre caricare il manoscritto PDF.
-2. Caricare il contenuto della cartella estratta nella radice del repository: `app.py`, `model.py`, `requirements.txt`, `test_model.py`, `README.md` e `.streamlit/config.toml` (quest'ultimo è facoltativo e definisce i colori). Su Mac, Cmd+Shift+. mostra i file nascosti. Se la cartella nascosta non viene caricata dal browser, l'app funziona ugualmente con il tema standard. Confermare il commit.
-3. Accedere a https://share.streamlit.io/ con GitHub e autorizzare il collegamento al repository.
-4. Selezionare Create app, quindi l'opzione per un'app esistente. Indicare il repository appena creato, il branch `main` (o quello effettivo) e `app.py` come main file path. Nelle impostazioni avanzate selezionare Python 3.12 se disponibile.
-5. Scegliere eventualmente un sottodominio libero e premere Deploy. Verificare che il caso base restituisca i risultati sotto riportati; controllare anche il preset Stress congiunto e l'esportazione CSV.
-6. Verificare l'accesso senza login in una finestra privata. Usare l'URL effettivo dell'app nel paper soltanto dopo questo controllo.
-
-Guida ufficiale: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy
 
 ## Risultati di riferimento
 
@@ -68,5 +58,6 @@ Le griglie complete sono riprodotte dal motore, ma non hanno una pagina dedicata
 - Il CSV usa la virgola come separatore, il punto come separatore decimale; gli importi sono in milioni di euro e i tassi in frazioni (0.8 = 80%).
 
 ## Stato della verifica
+Il motore numerico è stato sottoposto a sei test di validazione con esito positivo. L'applicazione è pubblicata su Streamlit Community Cloud e i risultati del caso base coincidono con quelli riportati nel paper.
 
-Motore numerico: sei test eseguiti con esito positivo. Sintassi Python: verificata. L'ambiente di preparazione non disponeva di Streamlit e non è stato possibile installarlo; il rendering e l'interazione nel browser devono quindi essere verificati al primo avvio. Il software non è ancora pubblicato e non dispone di URL pubblico o DOI.
+Accesso al simulatore: https://fondo-pmi-simulator.streamlit.app
