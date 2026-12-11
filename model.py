@@ -1,4 +1,4 @@
-"""Modello illustrativo omogeneo, Paper Fondo PMI, §§ 7.4–7.5.
+"""Modello illustrativo omogeneo, Paper Fondo PMI, §§ 7.2–7.3.
 Importi in milioni di euro; percentuali espresse come frazioni (0.8 = 80%).
 Nessuna calibrazione nazionale. Flussi temporali del caso base mantenuti fissi.
 """
